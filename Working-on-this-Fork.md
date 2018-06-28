@@ -1,0 +1,7 @@
+This is a fork of http://github.com/lightningnetwork/lnd.
+
+Due to the way go does dependency management with full paths, the simplest way to work on a fork is to [update the remotes for the git repository](http://blog.campoy.cat/2014/03/github-and-go-forking-pull-requests-and.html), which is what we recommend.
+
+We use `upstream` to refer to http://github.com/lightningnetwork/lnd, and `origin` to refer to this fork, http://github.com/kinesis-network/lnd.
+
+That means when you are first getting started, you should clone from http://github.com/lightningnetwork/lnd, then update your remotes, and then pull from origin.
