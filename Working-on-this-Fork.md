@@ -13,11 +13,14 @@ That means when you are first getting started, you should clone from http://gith
 - add gopath/bin to your PATH var in bash_profile/zshrc/bashrc with `export PATH=$PATH:$GOPATH/bin`
 - Run the script below to load lnd into your GOPATH, install LND, and setup the correct github remotes
 
+
+NOTE: This script requires ssh auth with github
+
 ```
 mkdir -p $GOPATH/src/github.com/lightningnetwork/lnd
 cd $GOPATH/src/github.com/lightningnetwork/lnd
-git clone https://github.com/kinesis-exchange/lnd .
-git remote add upstream https://github.com/lightningnetwork/lnd
+git clone git@github.com:kinesis-exchange/broker.git .
+git remote add upstream git@github.com:lightningnetwork/lnd.git
 make 
 make install
 ```
