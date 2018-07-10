@@ -24,4 +24,3 @@ make install
 
 
 You can now access the repo at `cd $GOPATH/src/lightningnetwork/lnd`
-- download lnd to gopath `go get github.com/lightningnetwork/lnd`
