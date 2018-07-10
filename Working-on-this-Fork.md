@@ -19,7 +19,7 @@ NOTE: This script requires ssh auth with github
 ```
 mkdir -p $GOPATH/src/github.com/lightningnetwork/lnd
 cd $GOPATH/src/github.com/lightningnetwork/lnd
-git clone git@github.com:kinesis-exchange/broker.git .
+git clone git@github.com:kinesis-exchange/lnd.git .
 git remote add upstream git@github.com:lightningnetwork/lnd.git
 make 
 make install
