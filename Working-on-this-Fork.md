@@ -9,7 +9,7 @@ That means when you are first getting started, you should clone from http://gith
 ### Steps for setup
 
 - Install go w/ `brew install go`
-- Make sure that `GOPATH` is set in your `bash_profile/zshrc/bashrc`
+- Make sure that `GOPATH` is set in your `bash_profile/zshrc/bashrc` (`export GOPATH=$HOME/go`)
 - add gopath/bin to your PATH var in bash_profile/zshrc/bashrc with `export PATH=$PATH:$GOPATH/bin`
 - Run the script below to load lnd into your GOPATH, install LND, and setup the correct github remotes
 
