@@ -27,3 +27,14 @@ make install
 
 
 You can now access the repo at `cd $GOPATH/src/lightningnetwork/lnd`
+
+### Using a branch w/ our other applications
+
+Our docker setup currently uses Docker's internal image storage. Any changes made to the lnd repo will require the rebuilding of images for the lnd-engine.
+
+In order to test your new lnd branch w/ the kinesis exchange you will need to do the following steps:
+
+1. Make and push a branch to `kinesis-exchange/lnd`
+2. On the lnd-engine, Change the `LND_VERSION` variable in the `build-images.sh` file to your custom branch
+3. Run `npm run build-images`
+4. restart all containers for your specific project with `docker-compose up -d --force-recreate`
